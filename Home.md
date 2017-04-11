@@ -1,1 +1,3 @@
-Welcome to the codeu_project_2017 wiki!
+# Magenta Messenger
+
+### RESTful API documentation page is available for reference.
