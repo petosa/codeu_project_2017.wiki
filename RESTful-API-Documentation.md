@@ -14,38 +14,24 @@ type: ALL_USERS
 ```
 #### Example Response
 ```json
-[  
-   {  
-      "id":{  
-         "root":{  
-            "id":1
+[
+   {
+      "id":{
+         "root":{
+            "id":16
          },
-         "id":-878669134
+         "id":175427771
       },
-      "uuid":"1.3416298162",
-      "name":"George P. Burdell",
-      "creation":{  
-         "date":"Apr 11, 2017 4:57:35 AM"
-      }
-   },
-   {  
-      "id":{  
-         "root":{  
-            "id":1
-         },
-         "id":-1932289030
-      },
-      "uuid":"1.2362678266",
-      "name":"Satya Nadella",
-      "creation":{  
-         "date":"Apr 11, 2017 4:57:55 AM"
+      "uuid":"16.175427771",
+      "name":"meme",
+      "creation":{
+         "date":"Apr 20, 2017 3:57:20 AM"
       }
    }
 ]
 ```
 
 ***
-
 
 # POST requests
 ## NEW_USER `post`
