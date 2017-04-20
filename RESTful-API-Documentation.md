@@ -20,19 +20,63 @@ type: ALL_USERS
          "root":{
             "id":16
          },
-         "id":175427771
+         "id":-1957095296
       },
-      "uuid":"16.175427771",
-      "name":"meme",
+      "uuid":"16.2337872000",
+      "name":"George P. Burdell",
       "creation":{
-         "date":"Apr 20, 2017 3:57:20 AM"
+         "date":"Apr 20, 2017 4:00:43 AM"
+      }
+   },
+   {
+      "id":{
+         "root":{
+            "id":16
+         },
+         "id":957731667
+      },
+      "uuid":"16.957731667",
+      "name":"Satya Nadella",
+      "creation":{
+         "date":"Apr 20, 2017 4:00:53 AM"
       }
    }
 ]
 ```
 
 ***
-
+## GET_USERS `get`
+Fetch an array of User objects given their UUIDs.
+#### Headers
+* `type` = `GET_USERS`
+* `uuids` = [`list`, `of`, `uuids`]
+#### Response
+User objects in a JSON list. If a provided UUID does not map to a User, it does not contribute to the reponse array.
+#### Example Request
+```
+GET  HTTP/1.1
+Host: 127.0.0.1:8000
+type: GET_USERS
+uuids: [16.957731667]
+```
+#### Example Response
+```json
+[
+   {
+      "id":{
+         "root":{
+            "id":16
+         },
+         "id":957731667
+      },
+      "uuid":"16.957731667",
+      "name":"Satya Nadella",
+      "creation":{
+         "date":"Apr 20, 2017 4:00:53 AM"
+      }
+   }
+]
+```
 # POST requests
 ## NEW_USER `post`
 Adds a new user to the server.
