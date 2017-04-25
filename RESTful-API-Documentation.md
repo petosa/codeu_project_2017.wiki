@@ -134,41 +134,23 @@ Georgia Tech
 #### Example Response
 ```json
 {
-   "summary":{
-      "id":{
-         "root":{
-            "id":16
-         },
-         "id":913114604
-      },
-      "owner":{
-         "root":{
-            "id":16
-         },
-         "id":-42229566
-      },
-      "creation":{
-         "date":"Apr 25, 2017 4:26:09 AM"
-      },
-      "title":"Georgia Tech"
-   },
    "id":{
       "root":{
          "id":16
       },
-      "id":913114604
+      "id":1963314073
    },
-   "uuid":"16.913114604",
+   "uuid":"16.1963314073",
    "owner":{
       "root":{
          "id":16
       },
-      "id":-42229566
+      "id":2147174445
    },
    "creation":{
-      "date":"Apr 25, 2017 4:26:09 AM"
+      "date":"Apr 25, 2017 4:37:57 AM"
    },
-   "title":"Georgia Tech",
+   "title":"Shred",
    "users":[
 
    ],
