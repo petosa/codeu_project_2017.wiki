@@ -112,3 +112,73 @@ George P. Burdell
 ```
 
 ***
+
+## NEW_CONVERSATION `post`
+Adds a new conversation to the server.
+#### Headers
+* `type` = `NEW_CONVERSATION`
+* `owner` = `UUID.as.string`
+#### Body
+The title of the conversation you want to create as a `raw` body.
+#### Response
+The new Conversation object in JSON.
+#### Example Request
+```
+POST  HTTP/1.1
+Host: 127.0.0.1:8000
+owner: 16.4252737730
+type: NEW_CONVERSATION
+
+Georgia Tech
+```
+#### Example Response
+```json
+{
+   "summary":{
+      "id":{
+         "root":{
+            "id":16
+         },
+         "id":913114604
+      },
+      "owner":{
+         "root":{
+            "id":16
+         },
+         "id":-42229566
+      },
+      "creation":{
+         "date":"Apr 25, 2017 4:26:09 AM"
+      },
+      "title":"Georgia Tech"
+   },
+   "id":{
+      "root":{
+         "id":16
+      },
+      "id":913114604
+   },
+   "uuid":"16.913114604",
+   "owner":{
+      "root":{
+         "id":16
+      },
+      "id":-42229566
+   },
+   "creation":{
+      "date":"Apr 25, 2017 4:26:09 AM"
+   },
+   "title":"Georgia Tech",
+   "users":[
+
+   ],
+   "firstMessage":{
+      "id":0
+   },
+   "lastMessage":{
+      "id":0
+   }
+}
+```
+
+***
