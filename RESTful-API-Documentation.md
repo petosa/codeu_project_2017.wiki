@@ -35,20 +35,6 @@ type: ALL_USERS
             "id":16,
             "uuid":"16"
          },
-         "id":-1132013071,
-         "uuid":"16.3162954225"
-      },
-      "name":"Satya Nadella",
-      "creation":{
-         "date":"Apr 25, 2017 4:45:24 AM"
-      }
-   },
-   {
-      "id":{
-         "root":{
-            "id":16,
-            "uuid":"16"
-         },
          "id":1290210563,
          "uuid":"16.1290210563"
       },
