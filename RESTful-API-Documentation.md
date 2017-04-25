@@ -18,27 +18,43 @@ type: ALL_USERS
    {
       "id":{
          "root":{
-            "id":16
+            "id":16,
+            "uuid":"16"
          },
-         "id":-1957095296
+         "id":-1925077659,
+         "uuid":"16.2369889637"
       },
-      "uuid":"16.2337872000",
       "name":"George P. Burdell",
       "creation":{
-         "date":"Apr 20, 2017 4:00:43 AM"
+         "date":"Apr 25, 2017 4:47:35 AM"
       }
    },
    {
       "id":{
          "root":{
-            "id":16
+            "id":16,
+            "uuid":"16"
          },
-         "id":957731667
+         "id":-1132013071,
+         "uuid":"16.3162954225"
       },
-      "uuid":"16.957731667",
       "name":"Satya Nadella",
       "creation":{
-         "date":"Apr 20, 2017 4:00:53 AM"
+         "date":"Apr 25, 2017 4:45:24 AM"
+      }
+   },
+   {
+      "id":{
+         "root":{
+            "id":16,
+            "uuid":"16"
+         },
+         "id":1290210563,
+         "uuid":"16.1290210563"
+      },
+      "name":"Satya Nadella",
+      "creation":{
+         "date":"Apr 25, 2017 4:48:47 AM"
       }
    }
 ]
@@ -65,14 +81,15 @@ uuids: [16.957731667]
    {
       "id":{
          "root":{
-            "id":16
+            "id":16,
+            "uuid":"16"
          },
-         "id":957731667
+         "id":1290210563,
+         "uuid":"16.1290210563"
       },
-      "uuid":"16.957731667",
       "name":"Satya Nadella",
       "creation":{
-         "date":"Apr 20, 2017 4:00:53 AM"
+         "date":"Apr 25, 2017 4:48:47 AM"
       }
    }
 ]
@@ -96,17 +113,18 @@ George P. Burdell
 ```
 #### Example Response
 ```json
-{  
-   "id":{  
-      "root":{  
-         "id":1
+{
+   "id":{
+      "root":{
+         "id":16,
+         "uuid":"16"
       },
-      "id":-1504516828
+      "id":-1925077659,
+      "uuid":"16.2369889637"
    },
-   "uuid":"16.2790450468",
    "name":"George P. Burdell",
-   "creation":{  
-      "date":"Apr 11, 2017 4:37:35 AM"
+   "creation":{
+      "date":"Apr 25, 2017 4:47:35 AM"
    }
 }
 ```
@@ -136,29 +154,34 @@ Georgia Tech
 {
    "id":{
       "root":{
-         "id":16
+         "id":16,
+         "uuid":"16"
       },
-      "id":1963314073
+      "id":996200980,
+      "uuid":"16.996200980"
    },
-   "uuid":"16.1963314073",
    "owner":{
       "root":{
-         "id":16
+         "id":16,
+         "uuid":"16"
       },
-      "id":2147174445
+      "id":-1132013071,
+      "uuid":"16.3162954225"
    },
    "creation":{
-      "date":"Apr 25, 2017 4:37:57 AM"
+      "date":"Apr 25, 2017 4:46:33 AM"
    },
-   "title":"Shred",
+   "title":"Georgia Tech",
    "users":[
 
    ],
    "firstMessage":{
-      "id":0
+      "id":0,
+      "uuid":"0"
    },
    "lastMessage":{
-      "id":0
+      "id":0,
+      "uuid":"0"
    }
 }
 ```
