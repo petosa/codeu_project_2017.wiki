@@ -15,34 +15,36 @@ type: ALL_USERS
 #### Example Response
 ```json
 [
-   {
-      "id":{
-         "root":{
-            "id":16,
-            "uuid":"16"
-         },
-         "id":-1925077659,
-         "uuid":"16.2369889637"
-      },
-      "name":"George P. Burdell",
-      "creation":{
-         "date":"Apr 25, 2017 4:47:35 AM"
-      }
-   },
-   {
-      "id":{
-         "root":{
-            "id":16,
-            "uuid":"16"
-         },
-         "id":1290210563,
-         "uuid":"16.1290210563"
-      },
-      "name":"Satya Nadella",
-      "creation":{
-         "date":"Apr 25, 2017 4:48:47 AM"
-      }
-   }
+	{
+		"id": {
+			"root": {
+				"id": 16,
+				"uuid": "16"
+			},
+			"id": 732592954,
+			"uuid": "16.732592954"
+		},
+		"name": "Satya Nadella",
+		"creation": {
+			"date": "Apr 26, 2017 5:41:07 PM",
+			"unix_date": 1493242867545
+		}
+	},
+	{
+		"id": {
+			"root": {
+				"id": 16,
+				"uuid": "16"
+			},
+			"id": -1782484030,
+			"uuid": "16.2512483266"
+		},
+		"name": "George P. Burdell",
+		"creation": {
+			"date": "Apr 26, 2017 5:39:08 PM",
+			"unix_date": 1493242748383
+		}
+	}
 ]
 ```
 
@@ -59,25 +61,26 @@ User objects in a JSON list. If a provided UUID does not map to a User, it does 
 GET  HTTP/1.1
 Host: 127.0.0.1:8000
 type: GET_USERS
-uuids: [16.957731667]
+uuids: [16.732592954]
 ```
 #### Example Response
 ```json
 [
-   {
-      "id":{
-         "root":{
-            "id":16,
-            "uuid":"16"
-         },
-         "id":1290210563,
-         "uuid":"16.1290210563"
-      },
-      "name":"Satya Nadella",
-      "creation":{
-         "date":"Apr 25, 2017 4:48:47 AM"
-      }
-   }
+	{
+		"id": {
+			"root": {
+				"id": 16,
+				"uuid": "16"
+			},
+			"id": 732592954,
+			"uuid": "16.732592954"
+		},
+		"name": "Satya Nadella",
+		"creation": {
+			"date": "Apr 26, 2017 5:41:07 PM",
+			"unix_date": 1493242867545
+		}
+	}
 ]
 ```
 # POST requests
@@ -100,18 +103,19 @@ George P. Burdell
 #### Example Response
 ```json
 {
-   "id":{
-      "root":{
-         "id":16,
-         "uuid":"16"
-      },
-      "id":-1925077659,
-      "uuid":"16.2369889637"
-   },
-   "name":"George P. Burdell",
-   "creation":{
-      "date":"Apr 25, 2017 4:47:35 AM"
-   }
+	"id": {
+		"root": {
+			"id": 16,
+			"uuid": "16"
+		},
+		"id": -1782484030,
+		"uuid": "16.2512483266"
+	},
+	"name": "George P. Burdell",
+	"creation": {
+		"date": "Apr 26, 2017 5:39:08 PM",
+		"unix_date": 1493242748383
+	}
 }
 ```
 
@@ -138,37 +142,36 @@ Georgia Tech
 #### Example Response
 ```json
 {
-   "id":{
-      "root":{
-         "id":16,
-         "uuid":"16"
-      },
-      "id":996200980,
-      "uuid":"16.996200980"
-   },
-   "owner":{
-      "root":{
-         "id":16,
-         "uuid":"16"
-      },
-      "id":-1132013071,
-      "uuid":"16.3162954225"
-   },
-   "creation":{
-      "date":"Apr 25, 2017 4:46:33 AM"
-   },
-   "title":"Georgia Tech",
-   "users":[
-
-   ],
-   "firstMessage":{
-      "id":0,
-      "uuid":"0"
-   },
-   "lastMessage":{
-      "id":0,
-      "uuid":"0"
-   }
+	"id": {
+		"root": {
+			"id": 16,
+			"uuid": "16"
+		},
+		"id": -1274833446,
+		"uuid": "16.3020133850"
+	},
+	"owner": {
+		"root": {
+			"id": 16,
+			"uuid": "16"
+		},
+		"id": -1782484030,
+		"uuid": "16.2512483266"
+	},
+	"creation": {
+		"date": "Apr 26, 2017 5:43:48 PM",
+		"unix_date": 1493243028040
+	},
+	"title": "Georgia Tech",
+	"users": [],
+	"firstMessage": {
+		"id": 0,
+		"uuid": "0"
+	},
+	"lastMessage": {
+		"id": 0,
+		"uuid": "0"
+	}
 }
 ```
 
